@@ -1,0 +1,9 @@
+def score_of_string(s):
+    score = 0
+    for i in range(1, len(s)):
+        score += abs(ord(s[i]) - ord(s[i-1]))
+    return score
+
+# Version interactive
+chaine = input("Tape ta chaîne : ")
+print("Le score de la chaîne est :", score_of_string(chaine))
